@@ -3,8 +3,8 @@
 import os
 
 LINE = (
-    "i brought you a live moth. it's asleep in your pillow. "
-    "act surprised at breakfast. — management"
+    "3:04am: live moth in your pillow = this month's rent. "
+    "breakfast in 5 minutes or i scream. — management"
 )
 
 
